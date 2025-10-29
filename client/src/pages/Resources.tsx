@@ -189,11 +189,9 @@ export default function Resources() {
               Our doctors are here to help. Schedule a consultation to discuss your specific concerns.
             </p>
             <Link href="/contact">
-              <a>
-                <Button size="lg" data-testid="button-schedule-consultation">
-                  Schedule a Consultation
-                </Button>
-              </a>
+              <Button size="lg" data-testid="button-schedule-consultation">
+                Schedule a Consultation
+              </Button>
             </Link>
           </Card>
         </div>

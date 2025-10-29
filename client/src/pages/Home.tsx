@@ -117,11 +117,9 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <Link href="/expertise">
-              <a>
-                <Button size="lg" data-testid="button-view-all-expertise">
-                  View All Specializations
-                </Button>
-              </a>
+              <Button size="lg" data-testid="button-view-all-expertise">
+                View All Specializations
+              </Button>
             </Link>
           </div>
         </div>
@@ -182,20 +180,16 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <a>
-                  <Button size="lg" className="gap-2" data-testid="button-contact-us">
-                    <Phone className="h-5 w-5" />
-                    Contact Us
-                  </Button>
-                </a>
+                <Button size="lg" className="gap-2" data-testid="button-contact-us">
+                  <Phone className="h-5 w-5" />
+                  Contact Us
+                </Button>
               </Link>
               <Link href="/locations">
-                <a>
-                  <Button size="lg" variant="outline" className="gap-2" data-testid="button-view-locations">
-                    <MapPin className="h-5 w-5" />
-                    View Locations
-                  </Button>
-                </a>
+                <Button size="lg" variant="outline" className="gap-2" data-testid="button-view-locations">
+                  <MapPin className="h-5 w-5" />
+                  View Locations
+                </Button>
               </Link>
             </div>
           </Card>

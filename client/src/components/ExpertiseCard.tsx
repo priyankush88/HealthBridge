@@ -33,12 +33,10 @@ export default function ExpertiseCard({
       </div>
       
       <Link href={link}>
-        <a className="mt-4">
-          <Button variant="ghost" className="gap-2 px-0 hover:gap-3 transition-all" data-testid={`button-learn-more-${title.toLowerCase().replace(/\s+/g, "-")}`}>
-            Learn More
-            <ArrowRight className="h-4 w-4" />
-          </Button>
-        </a>
+        <Button variant="ghost" className="gap-2 px-0 hover:gap-3 transition-all mt-4" data-testid={`button-learn-more-${title.toLowerCase().replace(/\s+/g, "-")}`}>
+          Learn More
+          <ArrowRight className="h-4 w-4" />
+        </Button>
       </Link>
     </Card>
   );

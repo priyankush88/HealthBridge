@@ -66,19 +66,15 @@ export default function DoctorCard({
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-3 w-full">
           <Link href={profileLink}>
-            <a className="flex-1">
-              <Button variant="default" className="w-full" data-testid={`button-learn-more-${name.toLowerCase().replace(/\s+/g, "-")}`}>
-                Learn More
-              </Button>
-            </a>
+            <Button variant="default" className="w-full" data-testid={`button-learn-more-${name.toLowerCase().replace(/\s+/g, "-")}`}>
+              Learn More
+            </Button>
           </Link>
           <Link href="/contact">
-            <a className="flex-1">
-              <Button variant="outline" className="w-full gap-2" data-testid={`button-book-${name.toLowerCase().replace(/\s+/g, "-")}`}>
-                <Calendar className="h-4 w-4" />
-                Book Appointment
-              </Button>
-            </a>
+            <Button variant="outline" className="w-full gap-2" data-testid={`button-book-${name.toLowerCase().replace(/\s+/g, "-")}`}>
+              <Calendar className="h-4 w-4" />
+              Book Appointment
+            </Button>
           </Link>
         </div>
       </div>

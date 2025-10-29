@@ -3,6 +3,7 @@ interface TimelineItemProps {
   degree: string;
   institution: string;
   isLast?: boolean;
+  color?: "soham" | "dorothy" | "primary";
 }
 
 export default function TimelineItem({
@@ -10,11 +11,18 @@ export default function TimelineItem({
   degree,
   institution,
   isLast = false,
+  color = "primary",
 }: TimelineItemProps) {
+  const colorClasses = {
+    soham: "bg-soham",
+    dorothy: "bg-dorothy",
+    primary: "bg-primary",
+  };
+
   return (
     <div className="flex gap-6">
       <div className="flex flex-col items-center">
-        <div className="w-4 h-4 rounded-full bg-primary flex-shrink-0" />
+        <div className={`w-4 h-4 rounded-full ${colorClasses[color]} flex-shrink-0`} />
         {!isLast && <div className="w-0.5 h-full bg-border mt-2" />}
       </div>
       <div className="pb-8 flex-1">

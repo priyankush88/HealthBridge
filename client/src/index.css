@@ -76,6 +76,16 @@
   --chart-4: 185 65% 40%;
   --chart-5: 200 80% 35%;
 
+  /* Dr. Soham - Blue Theme (Orthopaedic) */
+  --soham: 208 85% 42%;
+  --soham-foreground: 210 10% 98%;
+  --soham-light: 208 75% 95%;
+
+  /* Dr. Dorothy - Orange Theme (Fertility) */
+  --dorothy: 25 95% 53%;
+  --dorothy-foreground: 25 10% 98%;
+  --dorothy-light: 25 85% 95%;
+
   --font-sans: Inter, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
@@ -120,6 +130,14 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --soham-border: hsl(var(--soham));
+  --soham-border: hsl(from hsl(var(--soham)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --dorothy-border: hsl(var(--dorothy));
+  --dorothy-border: hsl(from hsl(var(--dorothy)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
 .dark {
@@ -194,6 +212,16 @@
   --chart-4: 185 65% 54%;
   --chart-5: 200 80% 50%;
 
+  /* Dr. Soham - Blue Theme (Orthopaedic) */
+  --soham: 208 85% 42%;
+  --soham-foreground: 210 10% 98%;
+  --soham-light: 208 60% 20%;
+
+  /* Dr. Dorothy - Orange Theme (Fertility) */
+  --dorothy: 25 95% 53%;
+  --dorothy-foreground: 25 10% 98%;
+  --dorothy-light: 25 75% 20%;
+
   --shadow-2xs: 0px 2px 0px 0px hsl(215 20% 5% / 0.15);
   --shadow-xs: 0px 2px 0px 0px hsl(215 20% 5% / 0.20);
   --shadow-sm: 0px 2px 0px 0px hsl(215 20% 5% / 0.25), 0px 1px 2px -1px hsl(215 20% 5% / 0.30);
@@ -231,6 +259,14 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --soham-border: hsl(var(--soham));
+  --soham-border: hsl(from hsl(var(--soham)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --dorothy-border: hsl(var(--dorothy));
+  --dorothy-border: hsl(from hsl(var(--dorothy)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
 @layer base {

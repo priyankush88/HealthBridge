@@ -81,6 +81,18 @@ export default {
           busy: "rgb(239 68 68)",
           offline: "rgb(156 163 175)",
         },
+        soham: {
+          DEFAULT: "hsl(var(--soham) / <alpha-value>)",
+          foreground: "hsl(var(--soham-foreground) / <alpha-value>)",
+          light: "hsl(var(--soham-light) / <alpha-value>)",
+          border: "var(--soham-border)",
+        },
+        dorothy: {
+          DEFAULT: "hsl(var(--dorothy) / <alpha-value>)",
+          foreground: "hsl(var(--dorothy-foreground) / <alpha-value>)",
+          light: "hsl(var(--dorothy-light) / <alpha-value>)",
+          border: "var(--dorothy-border)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
