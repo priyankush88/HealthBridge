@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Award, Calendar } from "lucide-react";
+import { Stethoscope, Calendar } from "lucide-react";
 
 interface DoctorCardProps {
   name: string;
@@ -21,6 +21,11 @@ export default function DoctorCard({
   highlight,
   profileLink,
 }: DoctorCardProps) {
+  // Determine color based on doctor's specialty
+  const isSoham = name.includes("Soham");
+  const iconBgColor = isSoham ? "bg-soham" : "bg-dorothy";
+  const iconTextColor = isSoham ? "text-soham-foreground" : "text-dorothy-foreground";
+  
   return (
     <Card className="p-8 hover-elevate transition-transform duration-300">
       <div className="flex flex-col items-center text-center space-y-6">
@@ -31,8 +36,8 @@ export default function DoctorCard({
             alt={`${name} - ${title}`}
             className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover border-4 border-primary/10"
           />
-          <div className="absolute -bottom-2 -right-2 bg-primary text-primary-foreground rounded-full p-3">
-            <Award className="h-6 w-6" />
+          <div className={`absolute -bottom-2 -right-2 ${iconBgColor} ${iconTextColor} rounded-full p-3`}>
+            <Stethoscope className="h-6 w-6" />
           </div>
         </div>
 

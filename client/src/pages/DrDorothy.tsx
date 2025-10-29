@@ -3,7 +3,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import TimelineItem from "@/components/TimelineItem";
 import { Link } from "wouter";
-import { Award, Calendar, Mail, Phone } from "lucide-react";
+import { Stethoscope, Award, Calendar, Mail, Phone } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import dorothyImage from "@assets/Dorothy_1761704947773.png";
 
@@ -35,7 +35,7 @@ export default function DrDorothy() {
                     className="w-64 h-64 rounded-lg object-cover border-4 border-dorothy/20 mx-auto"
                   />
                   <div className="absolute -bottom-3 -right-3 bg-dorothy text-dorothy-foreground rounded-full p-3">
-                    <Award className="h-6 w-6" />
+                    <Stethoscope className="h-6 w-6" />
                   </div>
                 </div>
               </div>

@@ -18,10 +18,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight" data-testid="text-hero-title">
               <span className="text-soham">HealthBridge</span>
             </h1>
-            <p className="text-xl md:text-2xl font-semibold">
-              <span className="text-dorothy">Expert Medical Care</span>
-            </p>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-xl md:text-2xl font-semibold text-dorothy">
               Restoring Mobility. Nurturing Life. Expert Care for Every Journey.
             </p>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">

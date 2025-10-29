@@ -29,8 +29,8 @@ export default function Header() {
             <div className="flex items-center gap-3 hover-elevate rounded-md px-2 py-1 -ml-2 cursor-pointer" data-testid="link-home">
               <img src={logoUrl} alt="HealthBridge Logo" className="h-12 w-12 md:h-14 md:w-14" />
               <div className="hidden sm:block">
-                <h1 className="text-xl font-bold text-foreground">HealthBridge</h1>
-                <p className="text-xs text-muted-foreground">Expert Medical Care</p>
+                <h1 className="text-xl font-bold text-soham">HealthBridge</h1>
+                <p className="text-xs text-dorothy">Expert Medical Care</p>
               </div>
             </div>
           </Link>

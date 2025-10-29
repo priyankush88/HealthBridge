@@ -3,7 +3,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import TimelineItem from "@/components/TimelineItem";
 import { Link } from "wouter";
-import { Award, Calendar, Mail, Phone } from "lucide-react";
+import { Stethoscope, Award, Calendar, Mail, Phone } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import sohamImage from "@assets/Soham_1761704958467.png";
 import cert1Image from "@assets/certificate 1_1761704968448.jpg";
@@ -37,7 +37,7 @@ export default function DrSoham() {
                     className="w-64 h-64 rounded-lg object-cover border-4 border-soham/20 mx-auto"
                   />
                   <div className="absolute -bottom-3 -right-3 bg-soham text-soham-foreground rounded-full p-3">
-                    <Award className="h-6 w-6" />
+                    <Stethoscope className="h-6 w-6" />
                   </div>
                 </div>
               </div>
