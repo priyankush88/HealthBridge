@@ -1,0 +1,189 @@
+# HealthBridge Website Development Prompt for Replit/Lovable AI Studio
+
+## Project Overview
+Create a professional, SEO-optimized medical website called **"HealthBridge"** with tagline: **"Restoring Mobility. Nurturing Life. Expert Care for Every Journey."**
+
+## Website Purpose
+A joint professional platform (not a clinic site) for two medical specialists in Kolkata, India. The website should establish credibility, provide information about their expertise, and facilitate appointment bookings.
+
+## Target Audience
+- Patients in and around Kolkata seeking orthopaedic, hand surgery, or fertility treatment
+- Referring doctors and hospital colleagues
+- Medical peers and conference networks
+
+## Doctor Profiles
+
+### Dr. Soham Ghosh - Orthopaedic & Hand Surgeon
+**Professional Qualifications:**
+- MBBS (R.G. Kar Medical College and Hospital, Kolkata, 2002-2008)
+- MS Orthopaedics (Calcutta National Medical College and Hospital, 2012-2015)
+- MCh Hand & Microsurgery (Dr. Paul Brand Institute for Hand Surgery, CMCH, Vellore, 2019-2022)
+- Fellowship of Arthroscopy & Sports Surgery (ISAKOS accredited, Apollo Gleneagles Hospital, 2016-2017)
+
+**Current Position:** 
+- Former Assistant Professor, Dept of Hand Surgery, CMCH, Vellore (Sept 2022 - Sept 2024)
+- West Bengal Medical Council Registration: 63652
+
+**Contact:** +91 90510 67971 | hands.sohamghosh@gmail.com
+
+**Specializations:**
+- Hand and wrist injuries
+- Brachial plexus surgery
+- Peripheral nerve ailments
+- Hand infections and microvascular surgery
+- Tendon repair and reconstruction
+- 360-degree care of hand injury and infection
+
+**Key Achievements:**
+- ISSH Best Academic Achievement Award (2023)
+- Dr. George Anderson Gold Medal for academic proficiency in Hand Surgery (2022)
+- Pioneering as one of the country's first trained hand surgeons
+- Multiple national conference presentations and publications
+
+**Consulting Locations:**
+1. **Institute of Neuroscience, Kolkata** - 6B AJC Bose Road, Beck Bagan, Kolkata-17 | Mon, Tue, Thu: 10am-2pm
+2. **Apollo Multi-speciality Hospital, Kolkata** - 58, Canal Circular Road, Kadapara, Kolkata-54 | Tue, Thu, Sat: 3pm-5pm
+3. **Manipal Hospital - Dhakuria** - CIT scheme, Gariahat Dhakuria, Kolkata-29 | Mon, Fri: 4pm-6pm
+4. **Sonoscan Healthcare** - 44, CIT Road, Ladies Park, Kolkata-14 | Tue: 6:30pm-8pm | Contact: 919775996262
+5. **Baksi Orthopaedic Trauma Centre** - 95, Hem Chandra Naskar Rd, Beleghata, Kolkata-10 | Wed, Sat (prior appointment) | Contact: 9197482 65788, 9198360 93453
+
+### Dr. Dorothy Dessa - Gynecology & Reproductive Medicine Specialist
+**Professional Qualifications:**
+- MBBS (R.G. Kar Medical College and Hospital, Kolkata, 2002-2008)
+- MS Obstetrics and Gynaecology (Calcutta National Medical College and Hospital, 2012-2015)
+- FNB Reproductive Medicine (Bangalore Assisted Conception Centre, 2021-2023)
+
+**Current Position:**
+- Former Consultant, Reproductive Medicine at Milann-The Fertility Centre, Bangalore (June 2023 - September 2024)
+- West Bengal Medical Council Registration: 63650
+
+**Contact:** +91 9051067954 | drdorothydessa@gmail.com
+
+**Specializations:**
+- In Vitro Fertilization (IVF)
+- Intra Uterine Insemination (IUI)
+- Highly specialized 3D and 4D Ultrasonography (Transabdominal and Transvaginal)
+- Male infertility treatment
+- Endoscopic and fertility preserving surgery
+- Clinical Embryology
+
+**Key Achievements:**
+- Extensive experience in high-risk obstetric cases
+- Independent IVF procedures (Oocyte retrieval, Embryo transfers)
+- Contributing author to medical textbooks on ART and infertility
+- Second prize in poster presentation at BOGSCON 2017
+- Active participant in Bengal Obstetric and Gynaecological Society since 2012
+
+**Consulting Locations:**
+1. **Ankur Fertility Clinic** - 23A/661A New Block O, Kolkata-53 | Mon-Sat: 9am-5pm | Contact: 919051371257, 919073562204
+
+## Website Structure & Content Requirements
+
+### 1. Homepage
+- **Hero Section:** Professional banner with both doctors' photos
+- **Introduction:** "Specialists in Orthopaedics & Reproductive Medicine, based in Kolkata"
+- **Clear CTAs:** "Know More About Dr. Soham" and "Know More About Dr. Dorothy"
+- **Quick Info Bar:** Consulting locations with WhatsApp/contact links
+- **Professional tone:** Elegant, knowledgeable, trustworthy
+
+### 2. About the Doctors (Separate Sections)
+**Dr. Soham Ghosh Section:**
+- Professional profile with education timeline
+- Specialties and achievements
+- Patient-first philosophy
+- "Book Appointment" button
+
+**Dr. Dorothy Dessa Section:**
+- Professional profile with education timeline
+- Fertility expertise and achievements  
+- Patient-first approach
+- "Book Appointment" button
+
+### 3. Areas of Expertise (Two Sub-sections)
+**Orthopaedics/Hand Microsurgery:**
+- Types of surgeries offered
+- Common conditions treated
+- Patient FAQs
+- When to consult
+
+**Gynecology/Fertility/IVF:**
+- Treatment options available
+- IVF and IUI procedures
+- Male infertility solutions
+- Patient FAQs
+
+### 4. Consulting Locations & Appointments
+- Complete hospital/clinic details for each doctor
+- Addresses with embedded Google Maps
+- Timing and contact information
+- Appointment booking instructions
+
+### 5. Patient Resources (SEO-focused)
+- Educational content: "When to visit a fertility specialist?"
+- "How to know if a hand injury needs surgery?"
+- Treatment preparation guides
+- Post-treatment care information
+
+### 6. Contact & Book Appointment
+- Contact forms for each doctor
+- WhatsApp integration
+- Email contacts
+- Hospital booking links
+
+## Technical Requirements
+
+### Design Specifications:
+- **Color Scheme:** Professional medical blues, whites, and subtle accent colors
+- **Typography:** Clean, readable fonts suitable for medical websites
+- **Layout:** Responsive design for mobile and desktop
+- **Navigation:** Clear, intuitive menu structure
+- **Professional Photography:** White coat, clinical environment photos needed
+
+### SEO Requirements:
+- **Meta Tags:** Optimized for "Hand Surgeon Kolkata", "Fertility Specialist Kolkata"
+- **Local SEO:** Location-based optimization for Kolkata searches
+- **Content Structure:** H1, H2 tags for proper hierarchy
+- **Loading Speed:** Optimized images and fast loading times
+- **Mobile Responsive:** Perfect mobile experience
+
+### Functionality:
+- **Contact Forms:** Separate forms for each doctor
+- **Google Maps Integration:** For all consulting locations
+- **WhatsApp Integration:** Direct messaging capability
+- **Appointment Booking:** Links to hospital systems or direct contact
+- **Testimonials Section:** Placeholder for future patient feedback
+
+## Content Tone & Style
+- **Professional but approachable**
+- **Evidence-based and credible**
+- **Empathetic to patient concerns**
+- **Clear and jargon-free**
+- **Trustworthy and authoritative**
+
+## Languages Supported
+- **Primary:** English
+- **Secondary:** Bengali, Hindi (as needed for patient communication)
+
+## Call-to-Action Strategy
+- Multiple appointment booking options
+- Clear contact information
+- WhatsApp quick contact
+- Hospital direct booking links
+- Emergency contact information
+
+## Future Enhancements
+- Patient testimonials section
+- Blog/articles section for medical insights
+- Online appointment scheduling system
+- Patient portal integration
+- Multilingual support
+
+## Compliance & Privacy
+- Medical website compliance standards
+- Patient privacy considerations
+- Professional medical advertising guidelines
+- HIPAA-like privacy standards for Indian medical practice
+
+---
+
+**Note:** This website should position both doctors as trusted medical professionals while maintaining the joint branding under "HealthBridge" - creating a unified platform that showcases their individual expertise while building collective credibility in the Kolkata medical community. highlight that Dorothy is one of the  few Qualified Reproductive medicine and surgery specialist, Soham is the first in Eastern India to have the MCh ( Hand Surgery) degree. Logo will be provided, put it such a way that it may help them to build brand. Will also put certificates(2 nos) for doctor sohom, put that properly under his name (small thumbnail) on clicking which it will expand in a pop up window (there shoud be a cross button to remove the pop up)
