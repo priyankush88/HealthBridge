@@ -15,10 +15,13 @@ export default function Home() {
       <section className="relative bg-gradient-to-br from-primary/5 via-background to-primary/5 py-16 md:py-24">
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto space-y-6 mb-16">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground tracking-tight" data-testid="text-hero-title">
-              HealthBridge
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight" data-testid="text-hero-title">
+              <span className="text-soham">HealthBridge</span>
             </h1>
-            <p className="text-xl md:text-2xl text-primary font-semibold">
+            <p className="text-xl md:text-2xl font-semibold">
+              <span className="text-dorothy">Expert Medical Care</span>
+            </p>
+            <p className="text-lg text-muted-foreground">
               Restoring Mobility. Nurturing Life. Expert Care for Every Journey.
             </p>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">

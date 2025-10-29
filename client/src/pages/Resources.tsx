@@ -9,7 +9,7 @@ export default function Resources() {
       <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-4xl">
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4" data-testid="text-resources-title">
-            Patient Resources
+            Patient Corner
           </h1>
           <p className="text-lg text-muted-foreground">
             Educational content to help you make informed healthcare decisions
@@ -17,16 +17,17 @@ export default function Resources() {
         </div>
 
         <div className="space-y-12">
-          {/* Article 1 */}
-          <Card className="p-8 hover-elevate transition-all">
-            <div className="flex gap-4 mb-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                <BookOpen className="h-6 w-6 text-primary" />
-              </div>
-              <div className="flex-1">
-                <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-3">
-                  When Should You Visit a Fertility Specialist?
-                </h2>
+          {/* Fertility Article 1 - Orange Background */}
+          <div className="bg-dorothy-light rounded-lg p-1">
+            <Card className="p-8 hover-elevate transition-all border-dorothy/20">
+              <div className="flex gap-4 mb-4">
+                <div className="w-12 h-12 rounded-lg bg-dorothy/10 flex items-center justify-center flex-shrink-0">
+                  <BookOpen className="h-6 w-6 text-dorothy" />
+                </div>
+                <div className="flex-1">
+                  <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-3">
+                    When Should You Visit a Fertility Specialist?
+                  </h2>
                 <p className="text-base text-muted-foreground leading-relaxed mb-4">
                   Understanding when to seek help from a reproductive medicine specialist can significantly improve your chances of conception.
                 </p>
@@ -58,21 +59,23 @@ export default function Resources() {
                       During your initial consultation, Dr. Dorothy Dessa will review your medical history, conduct necessary examinations, and may recommend fertility testing for both partners. This comprehensive evaluation helps create a personalized treatment plan tailored to your specific needs.
                     </p>
                   </div>
+                  </div>
                 </div>
               </div>
-            </div>
-          </Card>
+            </Card>
+          </div>
 
-          {/* Article 2 */}
-          <Card className="p-8 hover-elevate transition-all">
-            <div className="flex gap-4 mb-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                <FileText className="h-6 w-6 text-primary" />
+          {/* Ortho Article - Blue Background */}
+          <div className="bg-soham-light rounded-lg p-1">
+            <Card className="p-8 hover-elevate transition-all border-soham/20">
+              <div className="flex gap-4 mb-4">
+                <div className="w-12 h-12 rounded-lg bg-soham/10 flex items-center justify-center flex-shrink-0">
+                  <FileText className="h-6 w-6 text-soham" />
               </div>
-              <div className="flex-1">
-                <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-3">
-                  How to Know if a Hand Injury Needs Surgery
-                </h2>
+                <div className="flex-1">
+                  <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-3">
+                    How to Know if a Hand Injury Needs Surgery
+                  </h2>
                 <p className="text-base text-muted-foreground leading-relaxed mb-4">
                   Not all hand injuries require surgical intervention, but knowing when to seek specialized care is crucial for optimal recovery.
                 </p>
@@ -125,18 +128,20 @@ export default function Resources() {
                 </div>
               </div>
             </div>
-          </Card>
+            </Card>
+          </div>
 
-          {/* Article 3 */}
-          <Card className="p-8 hover-elevate transition-all">
-            <div className="flex gap-4 mb-4">
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                <Calendar className="h-6 w-6 text-primary" />
+          {/* Fertility Article 2 - Orange Background */}
+          <div className="bg-dorothy-light rounded-lg p-1">
+            <Card className="p-8 hover-elevate transition-all border-dorothy/20">
+              <div className="flex gap-4 mb-4">
+                <div className="w-12 h-12 rounded-lg bg-dorothy/10 flex items-center justify-center flex-shrink-0">
+                  <Calendar className="h-6 w-6 text-dorothy" />
               </div>
-              <div className="flex-1">
-                <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-3">
-                  Preparing for Your IVF Treatment
-                </h2>
+                <div className="flex-1">
+                  <h2 className="text-2xl md:text-3xl font-semibold text-foreground mb-3">
+                    Preparing for Your IVF Treatment
+                  </h2>
                 <p className="text-base text-muted-foreground leading-relaxed mb-4">
                   Proper preparation can significantly improve your IVF experience and success rates.
                 </p>
@@ -178,7 +183,8 @@ export default function Resources() {
                 </div>
               </div>
             </div>
-          </Card>
+            </Card>
+          </div>
 
           {/* CTA */}
           <Card className="p-8 text-center bg-primary/5 border-primary/20">

@@ -10,7 +10,7 @@ export default function Footer() {
     { path: "/dr-dorothy", label: "Dr. Dorothy" },
     { path: "/expertise", label: "Expertise" },
     { path: "/locations", label: "Locations" },
-    { path: "/resources", label: "Resources" },
+    { path: "/resources", label: "Patient Corner" },
     { path: "/contact", label: "Contact" },
   ];
 
