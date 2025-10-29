@@ -6,7 +6,8 @@ import logoUrl from "@assets/Final Logo_1761704934862.png";
 export default function Footer() {
   const navLinks = [
     { path: "/", label: "Home" },
-    { path: "/about", label: "About Doctors" },
+    { path: "/dr-soham", label: "Dr. Soham" },
+    { path: "/dr-dorothy", label: "Dr. Dorothy" },
     { path: "/expertise", label: "Expertise" },
     { path: "/locations", label: "Locations" },
     { path: "/resources", label: "Resources" },
@@ -41,9 +42,9 @@ export default function Footer() {
               {navLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a className="text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate inline-block px-2 py-1 -ml-2 rounded-md" data-testid={`link-footer-${link.label.toLowerCase().replace(" ", "-")}`}>
+                    <div className="text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate inline-block px-2 py-1 -ml-2 rounded-md cursor-pointer" data-testid={`link-footer-${link.label.toLowerCase().replace(" ", "-")}`}>
                       {link.label}
-                    </a>
+                    </div>
                   </Link>
                 </li>
               ))}

@@ -10,7 +10,8 @@ export default function Header() {
 
   const navItems = [
     { path: "/", label: "Home" },
-    { path: "/about", label: "About Doctors" },
+    { path: "/dr-soham", label: "Dr. Soham" },
+    { path: "/dr-dorothy", label: "Dr. Dorothy" },
     { path: "/expertise", label: "Expertise" },
     { path: "/locations", label: "Locations" },
     { path: "/resources", label: "Resources" },

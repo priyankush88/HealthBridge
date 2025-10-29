@@ -38,7 +38,7 @@ export default function Home() {
                 "Peripheral nerve ailments",
               ]}
               highlight="First MCh (Hand Surgery) in Eastern India"
-              profileLink="/about#dr-soham"
+              profileLink="/dr-soham"
             />
             <DoctorCard
               name="Dr. Dorothy Dessa"
@@ -50,7 +50,7 @@ export default function Home() {
                 "3D & 4D Ultrasonography",
               ]}
               highlight="Specialized Reproductive Medicine Expert"
-              profileLink="/about#dr-dorothy"
+              profileLink="/dr-dorothy"
             />
           </div>
         </div>

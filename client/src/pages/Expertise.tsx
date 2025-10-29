@@ -32,37 +32,37 @@ export default function Expertise() {
               icon={Hand}
               title="Hand & Wrist Injuries"
               description="Comprehensive treatment for fractures, dislocations, and soft tissue injuries of the hand and wrist."
-              link="/about#dr-soham"
+              link="/dr-soham"
             />
             <ExpertiseCard
               icon={Activity}
               title="Brachial Plexus Surgery"
               description="Advanced surgical techniques for nerve injuries affecting shoulder, arm, and hand function."
-              link="/about#dr-soham"
+              link="/dr-soham"
             />
             <ExpertiseCard
               icon={Microscope}
               title="Microvascular Surgery"
               description="Precision microsurgery for complex reconstructions and replantation procedures."
-              link="/about#dr-soham"
+              link="/dr-soham"
             />
             <ExpertiseCard
               icon={Bone}
               title="Tendon Repair"
               description="Expert tendon reconstruction and repair for restored hand function and mobility."
-              link="/about#dr-soham"
+              link="/dr-soham"
             />
             <ExpertiseCard
               icon={Activity}
               title="Peripheral Nerve Ailments"
               description="Diagnosis and treatment of carpal tunnel syndrome, nerve compressions, and injuries."
-              link="/about#dr-soham"
+              link="/dr-soham"
             />
             <ExpertiseCard
               icon={Hand}
               title="Sports Surgery"
               description="Arthroscopic procedures and sports injury management for athletes and active individuals."
-              link="/about#dr-soham"
+              link="/dr-soham"
             />
           </div>
 
@@ -126,37 +126,37 @@ export default function Expertise() {
               icon={Baby}
               title="In Vitro Fertilization (IVF)"
               description="Advanced IVF treatments with high success rates and personalized protocols."
-              link="/about#dr-dorothy"
+              link="/dr-dorothy"
             />
             <ExpertiseCard
               icon={Heart}
               title="Intrauterine Insemination (IUI)"
               description="Effective fertility treatment with careful monitoring and timing optimization."
-              link="/about#dr-dorothy"
+              link="/dr-dorothy"
             />
             <ExpertiseCard
               icon={Microscope}
               title="3D & 4D Ultrasonography"
               description="Advanced imaging for comprehensive fertility assessment and monitoring."
-              link="/about#dr-dorothy"
+              link="/dr-dorothy"
             />
             <ExpertiseCard
               icon={Activity}
               title="Male Infertility"
               description="Comprehensive evaluation and treatment options for male factor infertility."
-              link="/about#dr-dorothy"
+              link="/dr-dorothy"
             />
             <ExpertiseCard
               icon={Heart}
               title="Endoscopic Surgery"
               description="Minimally invasive fertility-preserving surgical procedures."
-              link="/about#dr-dorothy"
+              link="/dr-dorothy"
             />
             <ExpertiseCard
               icon={Baby}
               title="Clinical Embryology"
               description="Expert embryo culture, selection, and cryopreservation techniques."
-              link="/about#dr-dorothy"
+              link="/dr-dorothy"
             />
           </div>
 
