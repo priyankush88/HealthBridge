@@ -30,7 +30,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
             <DoctorCard
               name="Dr. Soham Ghosh"
-              title="Orthopaedic & Hand Surgeon"
+              title="Hand & Microsurgery Specialist"
               imageUrl={sohamImage}
               specializations={[
                 "Hand and wrist injuries",
@@ -57,27 +57,15 @@ export default function Home() {
       </section>
 
       {/* Quick Contact Bar */}
-      <section className="bg-card border-y py-6">
+      <section className="bg-gradient-to-r from-blue-50 to-orange-50 dark:from-blue-950/20 dark:to-orange-950/20 border-y py-8">
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-            <div className="flex items-center gap-2 text-sm font-medium text-foreground">
-              <MapPin className="h-5 w-5 text-primary" />
-              Multiple Locations in Kolkata
-            </div>
-            <div className="flex gap-3">
-              <a href="https://wa.me/919051067971" target="_blank" rel="noopener noreferrer">
-                <Button variant="outline" size="sm" className="gap-2" data-testid="button-whatsapp-quick-soham">
-                  <SiWhatsapp className="h-4 w-4" />
-                  Dr. Soham
-                </Button>
-              </a>
-              <a href="https://wa.me/919051067954" target="_blank" rel="noopener noreferrer">
-                <Button variant="outline" size="sm" className="gap-2" data-testid="button-whatsapp-quick-dorothy">
-                  <SiWhatsapp className="h-4 w-4" />
-                  Dr. Dorothy
-                </Button>
-              </a>
-            </div>
+            <Link href="/locations">
+              <div className="flex items-center gap-2 text-base font-medium text-foreground hover:text-primary transition-colors cursor-pointer hover-elevate px-4 py-2 rounded-md" data-testid="link-multiple-locations">
+                <MapPin className="h-5 w-5 text-primary" />
+                <span className="underline decoration-2 underline-offset-4">View All Consulting Locations in Kolkata</span>
+              </div>
+            </Link>
           </div>
         </div>
       </section>

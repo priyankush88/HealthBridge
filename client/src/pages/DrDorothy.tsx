@@ -13,7 +13,7 @@ export default function DrDorothy() {
   return (
     <div className="min-h-screen">
       {/* Dr. Dorothy Dessa - Orange Theme Section */}
-      <section className="bg-dorothy-light py-16 md:py-24">
+      <section className="bg-dorothy-light py-8 md:py-16">
         <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-6xl">
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold text-dorothy mb-4" data-testid="text-section-dorothy">
@@ -161,12 +161,12 @@ export default function DrDorothy() {
             Ready to Start Your Fertility Journey?
           </h2>
           <p className="text-lg text-muted-foreground mb-8">
-            Book an appointment with Dr. Dorothy Dessa
+            View our consulting locations and book an appointment with Dr. Dorothy Dessa
           </p>
-          <Link href="/contact">
+          <Link href="/locations">
             <Button size="lg" className="gap-2 bg-dorothy hover:bg-dorothy/90 text-dorothy-foreground" data-testid="button-book-appointment-dorothy">
               <Calendar className="h-5 w-5" />
-              Book an Appointment
+              View Locations & Book Appointment
             </Button>
           </Link>
         </div>

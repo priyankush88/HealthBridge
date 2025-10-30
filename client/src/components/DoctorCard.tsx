@@ -75,7 +75,7 @@ export default function DoctorCard({
               Learn More
             </Button>
           </Link>
-          <Link href="/contact">
+          <Link href="/locations">
             <Button variant="outline" className="w-full gap-2" data-testid={`button-book-${name.toLowerCase().replace(/\s+/g, "-")}`}>
               <Calendar className="h-4 w-4" />
               Book Appointment

@@ -14,17 +14,17 @@ export default function About() {
   return (
     <div className="min-h-screen">
       {/* Dr. Soham Ghosh - Blue Theme Section */}
-      <section id="dr-soham" className="bg-soham-light py-16 md:py-24 scroll-mt-24">
+      <section id="dr-soham" className="bg-soham-light py-8 md:py-16 scroll-mt-24">
         <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-6xl">
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold text-soham mb-4" data-testid="text-section-soham">
               Dr. Soham Ghosh
             </h1>
             <p className="text-xl font-medium text-soham/90 mb-2">
-              Orthopaedic & Hand Surgeon
+              Hand & Microsurgery Specialist | MCh (Hand Surgery)
             </p>
             <p className="text-base text-foreground/70 max-w-2xl mx-auto">
-              Restoring Mobility Through Expert Hand & Orthopaedic Care
+              Restoring Mobility Through Expert Hand & Microsurgical Care
             </p>
           </div>
 
@@ -55,7 +55,7 @@ export default function About() {
                     First MCh (Hand Surgery) in Eastern India
                   </Badge>
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    Former Assistant Professor, Department of Hand Surgery at CMCH Vellore. Pioneering hand surgeon with advanced training in microsurgery and peripheral nerve reconstruction.
+                    Former Assistant Professor, Department of Hand Surgery at CMCH Vellore. Pioneering hand and microsurgery specialist with advanced training in microvascular surgery and peripheral nerve reconstruction.
                   </p>
                 </div>
 
@@ -302,12 +302,12 @@ export default function About() {
             Ready to Get Expert Medical Care?
           </h2>
           <p className="text-lg text-muted-foreground mb-8">
-            Book an appointment with our specialized doctors
+            View our consulting locations and book an appointment with our specialized doctors
           </p>
-          <Link href="/contact">
+          <Link href="/locations">
             <Button size="lg" className="gap-2" data-testid="button-book-appointment-about">
               <Calendar className="h-5 w-5" />
-              Book an Appointment
+              View Locations & Book Appointment
             </Button>
           </Link>
         </div>

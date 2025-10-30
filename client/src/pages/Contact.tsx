@@ -1,14 +1,14 @@
 import { Card } from "@/components/ui/card";
 import ContactForm from "@/components/ContactForm";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 
 export default function Contact() {
   return (
-    <div className="min-h-screen py-16">
+    <div className="min-h-screen py-8">
       <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-6xl">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4" data-testid="text-contact-title">
             Contact Us
           </h1>
@@ -41,27 +41,22 @@ export default function Contact() {
                   Dr. Soham Ghosh
                 </h3>
                 <p className="text-sm text-muted-foreground mb-4">
-                  Orthopaedic & Hand Surgeon
+                  Hand & Microsurgery Specialist
                 </p>
                 
                 <div className="space-y-3">
-                  <a href="tel:+919051067971" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-2 -ml-2 rounded-md" data-testid="link-contact-phone-soham">
-                    <Phone className="h-5 w-5 text-primary" />
-                    +91 90510 67971
-                  </a>
-                  
                   <a href="mailto:hands.sohamghosh@gmail.com" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-2 -ml-2 rounded-md" data-testid="link-contact-email-soham">
                     <Mail className="h-5 w-5 text-primary" />
                     hands.sohamghosh@gmail.com
                   </a>
                   
                   <div className="pt-2">
-                    <a href="https://wa.me/919051067971" target="_blank" rel="noopener noreferrer">
-                      <Button className="w-full gap-2 bg-[#25D366] hover:bg-[#20BA5A]" data-testid="button-contact-whatsapp-soham">
-                        <SiWhatsapp className="h-4 w-4" />
-                        Message on WhatsApp
+                    <Link href="/locations">
+                      <Button className="w-full gap-2" data-testid="button-contact-locations-soham">
+                        <Phone className="h-4 w-4" />
+                        View Clinic Locations & Booking Numbers
                       </Button>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </Card>
@@ -76,23 +71,18 @@ export default function Contact() {
                 </p>
                 
                 <div className="space-y-3">
-                  <a href="tel:+919051067954" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-2 -ml-2 rounded-md" data-testid="link-contact-phone-dorothy">
-                    <Phone className="h-5 w-5 text-primary" />
-                    +91 90510 67954
-                  </a>
-                  
                   <a href="mailto:drdorothydessa@gmail.com" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-2 -ml-2 rounded-md" data-testid="link-contact-email-dorothy">
                     <Mail className="h-5 w-5 text-primary" />
                     drdorothydessa@gmail.com
                   </a>
                   
                   <div className="pt-2">
-                    <a href="https://wa.me/919051067954" target="_blank" rel="noopener noreferrer">
-                      <Button className="w-full gap-2 bg-[#25D366] hover:bg-[#20BA5A]" data-testid="button-contact-whatsapp-dorothy">
-                        <SiWhatsapp className="h-4 w-4" />
-                        Message on WhatsApp
+                    <Link href="/locations">
+                      <Button className="w-full gap-2" data-testid="button-contact-locations-dorothy">
+                        <Phone className="h-4 w-4" />
+                        View Clinic Locations & Booking Numbers
                       </Button>
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </Card>
