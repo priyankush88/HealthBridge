@@ -43,15 +43,18 @@ export default function LocationCard({
               {bookingUrl ? (
                 <>
                   <Globe className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                  <a
-                    href={bookingUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md"
-                    data-testid={`link-booking-${name.toLowerCase().replace(/\s+/g, "-")}`}
-                  >
-                    {contact || "Book Online Appointment"}
-                  </a>
+                  <div className="text-sm text-muted-foreground">
+                    Online Appointment{" "}
+                    <a
+                      href={bookingUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-red-600 hover:text-red-700 font-semibold transition-colors text-xs align-super"
+                      data-testid={`link-booking-${name.toLowerCase().replace(/\s+/g, "-")}`}
+                    >
+                      Click Here
+                    </a>
+                  </div>
                 </>
               ) : contact ? (
                 <>

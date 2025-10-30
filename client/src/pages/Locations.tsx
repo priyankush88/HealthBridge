@@ -31,7 +31,6 @@ export default function Locations() {
               name="Institute of Neuroscience, Kolkata"
               address="6B AJC Bose Road, Beck Bagan, Kolkata-17"
               timing="Monday, Tuesday, Thursday: 10:00 AM - 2:00 PM"
-              contact="9007781606"
               bookingUrl="https://neurokolkata.org/appointment/"
               mapUrl="https://maps.google.com/?q=Institute+of+Neuroscience+Kolkata+6B+AJC+Bose+Road"
             />
@@ -40,7 +39,6 @@ export default function Locations() {
               name="Apollo Multi-speciality Hospital, Kolkata"
               address="58, Canal Circular Road, Kadapara, Kolkata-54"
               timing="Tuesday, Thursday, Saturday: 3:00 PM - 5:00 PM"
-              contact="Online Appointment"
               bookingUrl="https://www.apollo247.com/hospital/apollo-multispeciality-hospitals-kolkata-in-kolkata-2fdb5332-6678-4fbb-bfd2-6ca6f77cfbcb"
               mapUrl="https://maps.google.com/?q=Apollo+Hospital+Canal+Circular+Road+Kolkata"
             />
@@ -49,7 +47,6 @@ export default function Locations() {
               name="Manipal Hospital - Dhakuria"
               address="CIT Scheme, Gariahat Dhakuria, LXXII Block A, P-4 & 5, Kolkata-29"
               timing="Monday, Friday: 4:00 PM - 6:00 PM"
-              contact="Online Appointment"
               bookingUrl="https://www.manipalhospitals.com/dhakuria/"
               mapUrl="https://maps.google.com/?q=Manipal+Hospital+Dhakuria+Kolkata"
             />
