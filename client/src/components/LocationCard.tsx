@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { MapPin, Clock, Phone, Navigation } from "lucide-react";
+import { MapPin, Clock, Phone, Navigation, Globe } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 
 interface LocationCardProps {
@@ -8,6 +8,7 @@ interface LocationCardProps {
   address: string;
   timing: string;
   contact?: string;
+  bookingUrl?: string;
   mapUrl?: string;
 }
 
@@ -16,6 +17,7 @@ export default function LocationCard({
   address,
   timing,
   contact,
+  bookingUrl,
   mapUrl,
 }: LocationCardProps) {
   return (
@@ -36,22 +38,39 @@ export default function LocationCard({
             <p className="text-sm text-muted-foreground">{timing}</p>
           </div>
 
-          {contact && (
+          {(contact || bookingUrl) && (
             <div className="flex gap-3">
-              <Phone className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-              {contact.startsWith('+') || contact.match(/^\d/) ? (
-                <a
-                  href={`tel:${contact}`}
-                  className="text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md"
-                  data-testid={`link-phone-${name.toLowerCase().replace(/\s+/g, "-")}`}
-                >
-                  {contact}
-                </a>
-              ) : (
-                <p className="text-sm text-muted-foreground font-medium">
-                  {contact}
-                </p>
-              )}
+              {bookingUrl ? (
+                <>
+                  <Globe className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                  <a
+                    href={bookingUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md"
+                    data-testid={`link-booking-${name.toLowerCase().replace(/\s+/g, "-")}`}
+                  >
+                    {contact || "Book Online Appointment"}
+                  </a>
+                </>
+              ) : contact ? (
+                <>
+                  <Phone className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                  {contact.startsWith('+') || contact.match(/^\d/) ? (
+                    <a
+                      href={`tel:${contact}`}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md"
+                      data-testid={`link-phone-${name.toLowerCase().replace(/\s+/g, "-")}`}
+                    >
+                      {contact}
+                    </a>
+                  ) : (
+                    <p className="text-sm text-muted-foreground font-medium">
+                      {contact}
+                    </p>
+                  )}
+                </>
+              ) : null}
             </div>
           )}
         </div>
