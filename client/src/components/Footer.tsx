@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Phone, Mail, MapPin } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import logoUrl from "@assets/Final Logo_1761704934862.png";
+import driviLogo from "@assets/logofinal_1761806866766.png";
 
 export default function Footer() {
   const navLinks = [
@@ -96,8 +97,13 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-muted-foreground text-center md:text-left">
-              © {new Date().getFullYear()} HealthBridge. All rights reserved.
+            <p className="text-sm text-muted-foreground text-center md:text-left flex items-center gap-2">
+              <img 
+                src={driviLogo} 
+                alt="DriviAI Logo" 
+                className="h-5 w-5 rotate-animation" 
+              />
+              © {new Date().getFullYear()} DriviAI. All rights reserved.
             </p>
             <div className="flex flex-col sm:flex-row items-center gap-4 text-xs text-muted-foreground">
               <span>Dr. Soham Ghosh - WBMC Reg: 63652</span>
