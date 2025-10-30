@@ -1,0 +1,89 @@
+1. Fix "Book Appointment" Functionality (CRITICAL)
+Remove the lead collection form that currently opens when clicking "Book Appointment"
+
+Instead, "Book Appointment" buttons should redirect users to a Consulting Locations page that displays:
+
+Complete list of all clinic/hospital locations where doctors are available
+
+Full address for each location
+
+Contact numbers for each location
+
+Consultation timings/days for each location
+
+Map links (Google Maps) for each location
+
+Apply this fix to ALL "Book Appointment" buttons/links across the entire website
+
+2. Minimize Gap Between Navigation Bar and Page Content
+Reduce the margin-top or padding-top spacing between the header/navigation bar and the main content section on every page
+
+The gap should be minimized to approximately 20-30px for a cleaner, more professional look
+
+Apply this consistently across all pages (Home, About, Services, Doctors, Contact, etc.)
+
+3. Fix Page Navigation Scroll Behavior
+When users click on any navigation menu item or internal link, ensure the page scrolls to the TOP of the destination page/section
+
+Add scroll-behavior: smooth; and use scrollIntoView({behavior: 'smooth', block: 'start'}) or equivalent
+
+Currently, pages load at the bottom, making users confused about whether they reached the correct page
+
+4. Redesign "Multiple Locations in Kolkata" Section
+Either:
+
+Option A (Preferred): Make "Multiple Locations in Kolkata" a clickable hyperlink that opens a detailed locations page with complete address, timings, and contact details for each clinic
+
+Option B: Replace with text: "Connect directly with the doctor" and provide hospital booking number
+
+Improve visual design of this section with:
+
+A soothing pastel color band/background (light blue, light green, or soft cream)
+
+Better typography and spacing
+
+Professional card-based layout if showing multiple locations
+
+5. Update WhatsApp Contact Integration
+Remove personal WhatsApp numbers and "Chat with doctor directly" options
+
+Replace with:
+
+Hospital's official booking WhatsApp number
+
+Hospital's direct booking phone number
+
+Online appointment booking link (if available) - make it a prominent, clickable button
+
+Display as: "Book Appointment: Call [Hospital Number] | WhatsApp [Hospital WhatsApp] | [Book Online Button]"
+
+6. Correct Dr. Soham's Specialty Label
+Do NOT label Dr. Soham as "Orthopaedic" - verify his actual specialty and update accordingly
+
+If he is not comfortable with "Orthopaedic" designation, use his actual specialization (e.g., "Sports Medicine Specialist," "Musculoskeletal Expert," or whatever he prefers)
+
+Update this across all instances where his profile appears
+
+7. General UX Improvements
+Ensure all internal links work correctly and lead to the intended pages
+
+Make sure all buttons have hover effects for better user interaction
+
+Ensure responsive design works properly on mobile, tablet, and desktop
+
+Check that all images load properly and have appropriate alt text
+
+Verify color contrast meets accessibility standards
+
+8. Testing Checklist After Changes
+Test all "Book Appointment" buttons - should open locations page, not form
+
+Click through all navigation menu items - should scroll to top of each page
+
+Check gap spacing between navbar and content on all pages
+
+Verify WhatsApp and phone numbers are hospital numbers, not personal
+
+Confirm Dr. Soham's specialty is correctly labeled
+
+Test on mobile and desktop views
