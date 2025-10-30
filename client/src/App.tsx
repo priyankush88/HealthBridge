@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 import Home from "@/pages/Home";
 import DrSoham from "@/pages/DrSoham";
 import DrDorothy from "@/pages/DrDorothy";
+import About from "@/pages/About";
 import Expertise from "@/pages/Expertise";
 import Locations from "@/pages/Locations";
 import Resources from "@/pages/Resources";
@@ -19,7 +20,7 @@ function ScrollToTop() {
   const [location] = useLocation();
   
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }, [location]);
   
   return null;
@@ -33,6 +34,7 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/dr-soham" component={DrSoham} />
         <Route path="/dr-dorothy" component={DrDorothy} />
+        <Route path="/about" component={About} />
         <Route path="/expertise" component={Expertise} />
         <Route path="/locations" component={Locations} />
         <Route path="/resources" component={Resources} />
