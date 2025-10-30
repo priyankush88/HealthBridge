@@ -6,6 +6,8 @@ import { Link } from "wouter";
 import { Stethoscope, Award, Calendar, Mail, Phone } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import dorothyImage from "@assets/Dorothy_1761704947773.png";
+import cert1Image from "@assets/image_1761790361126.png";
+import cert2Image from "@assets/image_1761790405927.png";
 
 export default function DrDorothy() {
   return (
@@ -138,6 +140,14 @@ export default function DrDorothy() {
                   color="dorothy"
                   isLast
                 />
+              </div>
+            </div>
+
+            <div className="mt-12 pt-12 border-t border-dorothy/10">
+              <h3 className="text-2xl font-semibold text-foreground mb-6">Certifications</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <img src={cert1Image} alt="Letter of Recommendation from Milann" className="rounded-lg border border-dorothy/20 w-full" />
+                <img src={cert2Image} alt="FNB Certificate - National Board of Examinations" className="rounded-lg border border-dorothy/20 w-full" />
               </div>
             </div>
           </Card>
