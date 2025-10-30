@@ -14,7 +14,7 @@ export default function About() {
   return (
     <div className="min-h-screen">
       {/* Dr. Soham Ghosh - Blue Theme Section */}
-      <section id="dr-soham" className="bg-soham-light py-8 md:py-16 scroll-mt-24">
+      <section id="dr-soham" className="bg-soham-light py-4 md:py-8 scroll-mt-24">
         <div className="container mx-auto px-4 md:px-6 lg:px-8 max-w-6xl">
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold text-soham mb-4" data-testid="text-section-soham">
