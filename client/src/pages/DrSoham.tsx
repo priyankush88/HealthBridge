@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import TimelineItem from "@/components/TimelineItem";
-import CertificateCarousel from "@/components/CertificateCarousel";
+import CertificateGrid from "@/components/CertificateGrid";
 import { Link } from "wouter";
 import { Stethoscope, Award, Calendar, Mail, Phone } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
@@ -17,19 +17,23 @@ export default function DrSoham() {
   const certificates = [
     { 
       src: cert1Image, 
-      alt: "ISSH Award Certificate - Dr. Soham Ghosh" 
+      alt: "ISSH Award Certificate - Dr. Soham Ghosh",
+      title: "ISSH Award Certificate"
     },
     { 
       src: cert2Image, 
-      alt: "MCh Degree Certificate - Hand & Microsurgery" 
+      alt: "MCh Degree Certificate - Hand & Microsurgery",
+      title: "MCh Hand Surgery Degree"
     },
     { 
       src: cert3Image, 
-      alt: "Testimonial - Department of Hand Surgery, CMC Vellore" 
+      alt: "Testimonial - Department of Hand Surgery, CMC Vellore",
+      title: "CMC Vellore Testimonial (2024)"
     },
     { 
       src: cert4Image, 
-      alt: "Dr. George Anderson Medal for MCh Hand Surgery - Christian Medical College" 
+      alt: "Dr. George Anderson Medal for MCh Hand Surgery - Christian Medical College",
+      title: "Dr. George Anderson Medal (2022)"
     },
   ];
 
@@ -174,9 +178,7 @@ export default function DrSoham() {
 
             <div className="mt-12 pt-12 border-t border-soham/10">
               <h3 className="text-2xl font-semibold text-foreground mb-6">Certifications & Awards</h3>
-              <div className="max-w-4xl mx-auto">
-                <CertificateCarousel certificates={certificates} theme="blue" />
-              </div>
+              <CertificateGrid certificates={certificates} theme="blue" />
             </div>
           </Card>
         </div>

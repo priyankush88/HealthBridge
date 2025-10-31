@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import TimelineItem from "@/components/TimelineItem";
+import CertificateGrid from "@/components/CertificateGrid";
 import { Link } from "wouter";
 import { Stethoscope, Award, Calendar, Mail, Phone } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
@@ -10,6 +11,20 @@ import cert1Image from "@assets/image_1761790361126.png";
 import cert2Image from "@assets/image_1761790405927.png";
 
 export default function DrDorothy() {
+  // Certificate images array - Add new certificates here
+  const certificates = [
+    { 
+      src: cert1Image, 
+      alt: "Letter of Recommendation from Milann - Dr. Dorothy Dessa",
+      title: "Letter of Recommendation - Milann"
+    },
+    { 
+      src: cert2Image, 
+      alt: "FNB Certificate - National Board of Examinations",
+      title: "FNB Reproductive Medicine Certificate"
+    },
+  ];
+
   return (
     <div className="min-h-screen">
       {/* Dr. Dorothy Dessa - Orange Theme Section */}
@@ -144,11 +159,8 @@ export default function DrDorothy() {
             </div>
 
             <div className="mt-12 pt-12 border-t border-dorothy/10">
-              <h3 className="text-2xl font-semibold text-foreground mb-6">Certifications</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <img src={cert1Image} alt="Letter of Recommendation from Milann" className="rounded-lg border border-dorothy/20 w-full" />
-                <img src={cert2Image} alt="FNB Certificate - National Board of Examinations" className="rounded-lg border border-dorothy/20 w-full" />
-              </div>
+              <h3 className="text-2xl font-semibold text-foreground mb-6">Certifications & Awards</h3>
+              <CertificateGrid certificates={certificates} theme="orange" />
             </div>
           </Card>
         </div>

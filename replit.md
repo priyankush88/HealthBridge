@@ -10,14 +10,22 @@ HealthBridge is a professional medical website serving as a joint platform for t
 
 ## Recent Updates (October 31, 2025)
 
-### Certificate Carousel Component
-- Added reusable `CertificateCarousel` component for displaying certificates/awards
-- Implemented on Dr. Soham's page with 4 certificates including 2 new additions:
+### Certificate Grid Gallery Component
+- Added responsive `CertificateGrid` component with lightbox functionality
+- Implemented on both Dr. Soham and Dr. Dorothy pages
+- **Dr. Soham (Blue Theme)**: 4 certificates including 2 new additions:
   - Testimonial from Department of Hand Surgery, CMC Vellore (2024)
   - Dr. George Anderson Medal for MCh Hand Surgery (2022)
-- Features: Navigation arrows, dot indicators, slide counter, smooth animations
-- Fully responsive and accessible with keyboard navigation support
-- Easy expansion: Simply add images to array (see `CAROUSEL_USAGE_GUIDE.md`)
+- **Dr. Dorothy (Orange Theme)**: 2 certificates
+- Features:
+  - Responsive CSS Grid layout (1/2/3 columns based on screen size)
+  - `object-fit: contain` ensures aspect ratios preserved (no cropping/distortion)
+  - Click-to-enlarge lightbox with full-screen modal
+  - Navigation arrows in lightbox (Previous/Next)
+  - Hover effects with zoom icon overlay
+  - Keyboard navigation (Arrow keys, Escape)
+  - Theme-aware styling (blue/orange borders and overlays)
+- Easy expansion: Add image to array (see `CERTIFICATE_GRID_USAGE_GUIDE.md`)
 
 ### Footer Update
 - Changed branding to "DriviAI. All rights reserved"
@@ -74,6 +82,7 @@ Preferred communication style: Simple, everyday language.
 - Expertise cards with icons and descriptions
 - Location cards with address, timing, and contact information
 - Timeline components for educational background
+- Certificate grid gallery with lightbox modal
 - FAQ accordion items
 - Smooth scroll-to-top on navigation
 
