@@ -2,14 +2,37 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import TimelineItem from "@/components/TimelineItem";
+import CertificateCarousel from "@/components/CertificateCarousel";
 import { Link } from "wouter";
 import { Stethoscope, Award, Calendar, Mail, Phone } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import sohamImage from "@assets/Soham_1761704958467.png";
 import cert1Image from "@assets/certificate 1_1761704968448.jpg";
 import cert2Image from "@assets/certificate 2_1761704968448.jpg";
+import cert3Image from "@assets/certificate 3_1761876961450.jpg";
+import cert4Image from "@assets/certificate 4_1761876961451.jpg";
 
 export default function DrSoham() {
+  // Certificate images array - Add new certificates here
+  const certificates = [
+    { 
+      src: cert1Image, 
+      alt: "ISSH Award Certificate - Dr. Soham Ghosh" 
+    },
+    { 
+      src: cert2Image, 
+      alt: "MCh Degree Certificate - Hand & Microsurgery" 
+    },
+    { 
+      src: cert3Image, 
+      alt: "Testimonial - Department of Hand Surgery, CMC Vellore" 
+    },
+    { 
+      src: cert4Image, 
+      alt: "Dr. George Anderson Medal for MCh Hand Surgery - Christian Medical College" 
+    },
+  ];
+
   return (
     <div className="min-h-screen">
       {/* Dr. Soham Ghosh - Blue Theme Section */}
@@ -150,10 +173,9 @@ export default function DrSoham() {
             </div>
 
             <div className="mt-12 pt-12 border-t border-soham/10">
-              <h3 className="text-2xl font-semibold text-foreground mb-6">Certifications</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <img src={cert1Image} alt="ISSH Award Certificate" className="rounded-lg border border-soham/20 w-full" />
-                <img src={cert2Image} alt="MCh Degree Certificate" className="rounded-lg border border-soham/20 w-full" />
+              <h3 className="text-2xl font-semibold text-foreground mb-6">Certifications & Awards</h3>
+              <div className="max-w-4xl mx-auto">
+                <CertificateCarousel certificates={certificates} theme="blue" />
               </div>
             </div>
           </Card>

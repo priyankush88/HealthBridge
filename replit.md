@@ -8,6 +8,31 @@ HealthBridge is a professional medical website serving as a joint platform for t
 
 **Primary Purpose**: Information platform for patients seeking orthopaedic, hand surgery, or fertility treatment in Kolkata, as well as for referring doctors and medical peers.
 
+## Recent Updates (October 31, 2025)
+
+### Certificate Carousel Component
+- Added reusable `CertificateCarousel` component for displaying certificates/awards
+- Implemented on Dr. Soham's page with 4 certificates including 2 new additions:
+  - Testimonial from Department of Hand Surgery, CMC Vellore (2024)
+  - Dr. George Anderson Medal for MCh Hand Surgery (2022)
+- Features: Navigation arrows, dot indicators, slide counter, smooth animations
+- Fully responsive and accessible with keyboard navigation support
+- Easy expansion: Simply add images to array (see `CAROUSEL_USAGE_GUIDE.md`)
+
+### Footer Update
+- Changed branding to "DriviAI. All rights reserved"
+- Added animated rotating DriviAI logo (20px, 3-second rotation)
+
+### Online Booking Display
+- Updated online booking locations to show "Online Appointment" with red "Click Here" superscript
+- Removed phone numbers from online booking locations (Institute of Neuroscience, Apollo, Manipal)
+- Clear visual distinction between phone contact and online booking with Globe/Phone icons
+
+### Spacing Optimization
+- Reduced page spacing globally for tighter, more compact layout
+- Hero section: py-16 md:py-24 → py-8 md:py-12
+- Page sections: py-8 → py-4 for consistent header-to-content spacing
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
