@@ -12,15 +12,15 @@ export default function Expertise() {
             Our Areas of Expertise
           </h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive medical care across orthopaedics, hand microsurgery, and reproductive medicine
+            Comprehensive medical care across hand microsurgery and reproductive medicine
           </p>
         </div>
 
-        {/* Orthopaedics & Hand Surgery Section */}
+        {/* Hand & Microsurgery Section */}
         <section id="hand-surgery" className="mb-20 scroll-mt-24">
           <div className="mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Orthopaedics & Hand Microsurgery
+              Hand & Microsurgery
             </h2>
             <p className="text-lg text-muted-foreground">
               Expert care by Dr. Soham Ghosh, First MCh (Hand Surgery) in Eastern India

@@ -32,7 +32,7 @@ export default function Footer() {
               Restoring Mobility. Nurturing Life. Expert Care for Every Journey.
             </p>
             <p className="text-sm text-muted-foreground mt-4 leading-relaxed">
-              Specialists in Orthopaedics & Reproductive Medicine, based in Kolkata.
+              Specialists in Hand & Microsurgery & Reproductive Medicine, based in Kolkata.
             </p>
           </div>
 
