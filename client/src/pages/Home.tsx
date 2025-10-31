@@ -22,7 +22,7 @@ export default function Home() {
               Restoring Mobility. Nurturing Life. Expert Care for Every Journey.
             </p>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Specialists in Hand & Microsurgery & Reproductive Medicine, based in Kolkata
+              Specialists in Hand & Microsurgery And Reproductive Medicine, based in Kolkata
             </p>
           </div>
 
