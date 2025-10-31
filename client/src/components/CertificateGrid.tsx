@@ -126,7 +126,7 @@ export default function CertificateGrid({
       {/* Lightbox Modal */}
       {selectedIndex !== null && (
         <div
-          className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-black/90 overflow-y-auto overflow-x-hidden"
           onClick={closeLightbox}
           onKeyDown={handleKeyDown}
           tabIndex={0}
@@ -139,7 +139,7 @@ export default function CertificateGrid({
             variant="ghost"
             size="icon"
             onClick={closeLightbox}
-            className="absolute top-4 right-4 text-white hover:bg-white/20 rounded-full"
+            className="fixed top-4 right-4 text-white hover:bg-white/20 rounded-full z-10"
             data-testid="button-lightbox-close"
             aria-label="Close lightbox"
           >
@@ -155,7 +155,7 @@ export default function CertificateGrid({
                 e.stopPropagation();
                 goToPrevious();
               }}
-              className="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:bg-white/20 rounded-full"
+              className="fixed left-4 top-1/2 -translate-y-1/2 text-white hover:bg-white/20 rounded-full z-10"
               data-testid="button-lightbox-prev"
               aria-label="Previous certificate"
             >
@@ -174,7 +174,7 @@ export default function CertificateGrid({
                 e.stopPropagation();
                 goToNext();
               }}
-              className="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:bg-white/20 rounded-full"
+              className="fixed right-4 top-1/2 -translate-y-1/2 text-white hover:bg-white/20 rounded-full z-10"
               data-testid="button-lightbox-next"
               aria-label="Next certificate"
             >
@@ -184,26 +184,28 @@ export default function CertificateGrid({
             </Button>
           )}
 
-          {/* Enlarged Image */}
-          <div
-            className="max-w-6xl max-h-[90vh] w-full"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <img
-              src={certificates[selectedIndex].src}
-              alt={certificates[selectedIndex].alt}
-              className="w-full h-full object-contain"
-              data-testid={`lightbox-image-${selectedIndex}`}
-            />
-            
-            {/* Image Info */}
-            <div className="mt-4 text-center">
-              <p className="text-white text-sm">
-                {certificates[selectedIndex].title || certificates[selectedIndex].alt}
-              </p>
-              <p className="text-white/60 text-xs mt-1">
-                {selectedIndex + 1} of {certificates.length}
-              </p>
+          {/* Enlarged Image - Centered and Scrollable */}
+          <div className="min-h-screen flex items-center justify-center p-4 py-20">
+            <div
+              className="max-w-6xl w-full"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <img
+                src={certificates[selectedIndex].src}
+                alt={certificates[selectedIndex].alt}
+                className="w-full h-auto object-contain"
+                data-testid={`lightbox-image-${selectedIndex}`}
+              />
+              
+              {/* Image Info */}
+              <div className="mt-4 text-center pb-8">
+                <p className="text-white text-sm">
+                  {certificates[selectedIndex].title || certificates[selectedIndex].alt}
+                </p>
+                <p className="text-white/60 text-xs mt-1">
+                  {selectedIndex + 1} of {certificates.length}
+                </p>
+              </div>
             </div>
           </div>
         </div>
