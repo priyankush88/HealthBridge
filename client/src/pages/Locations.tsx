@@ -84,7 +84,7 @@ export default function Locations() {
               Dr. Dorothy Dessa
             </h2>
             <p className="text-lg text-muted-foreground">
-              Reproductive Medicine Specialist
+              Reproductive medicine and surgery specialist
             </p>
           </div>
 
