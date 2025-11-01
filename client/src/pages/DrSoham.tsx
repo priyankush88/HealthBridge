@@ -123,16 +123,10 @@ export default function DrSoham() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-3 pt-4">
-                  <a href="tel:+919051067971">
-                    <Button className="gap-2 w-full sm:w-auto bg-soham hover:bg-soham/90 text-soham-foreground border-soham" data-testid="button-call-soham">
-                      <Phone className="h-4 w-4" />
-                      +91 90510 67971
-                    </Button>
-                  </a>
-                  <a href="https://wa.me/919051067971" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer">
                     <Button className="gap-2 w-full sm:w-auto bg-[#25D366] hover:bg-[#20BA5A]" data-testid="button-whatsapp-soham">
                       <SiWhatsapp className="h-4 w-4" />
-                      WhatsApp
+                      WhatsApp: +91 81004 35512
                     </Button>
                   </a>
                   <a href="mailto:hands.sohamghosh@gmail.com">

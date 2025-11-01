@@ -35,7 +35,7 @@ export default function DrDorothy() {
               Dr. Dorothy Dessa
             </h1>
             <p className="text-xl font-medium text-dorothy/90 mb-2">
-              Reproductive Medicine Specialist
+              Reproductive medicine and surgery specialist
             </p>
             <p className="text-base text-foreground/70 max-w-2xl mx-auto">
               Nurturing Life Through Expert Fertility Care & Reproductive Medicine
@@ -66,7 +66,7 @@ export default function DrDorothy() {
                     FNB (Reproductive Medicine), MS (OBG), MBBS
                   </p>
                   <Badge className="mb-4 bg-dorothy hover:bg-dorothy/90 text-dorothy-foreground border-dorothy">
-                    Specialized Reproductive Medicine Expert
+                    Reproductive medicine and surgery specialist
                   </Badge>
                   <p className="text-base text-muted-foreground leading-relaxed">
                     Former Consultant in Reproductive Medicine at Milann - The Fertility Centre, Bangalore. One of the few qualified reproductive medicine and surgery specialists with extensive IVF expertise.
@@ -111,16 +111,10 @@ export default function DrDorothy() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-3 pt-4">
-                  <a href="tel:+919051067954">
-                    <Button className="gap-2 w-full sm:w-auto bg-dorothy hover:bg-dorothy/90 text-dorothy-foreground border-dorothy" data-testid="button-call-dorothy">
-                      <Phone className="h-4 w-4" />
-                      +91 90510 67954
-                    </Button>
-                  </a>
-                  <a href="https://wa.me/919051067954" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer">
                     <Button className="gap-2 w-full sm:w-auto bg-[#25D366] hover:bg-[#20BA5A]" data-testid="button-whatsapp-dorothy">
                       <SiWhatsapp className="h-4 w-4" />
-                      WhatsApp
+                      WhatsApp: +91 81004 35512
                     </Button>
                   </a>
                   <a href="mailto:drdorothydessa@gmail.com">

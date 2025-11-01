@@ -67,7 +67,7 @@ export default function Contact() {
                   Dr. Dorothy Dessa
                 </h3>
                 <p className="text-sm text-muted-foreground mb-4">
-                  Reproductive Medicine Specialist
+                  Reproductive medicine and surgery specialist
                 </p>
                 
                 <div className="space-y-3">

@@ -51,7 +51,14 @@ export default function DoctorCard({
           </p>
           
           {/* Highlight Badge */}
-          <Badge variant="outline" className="text-xs px-3 py-1">
+          <Badge 
+            variant="outline" 
+            className={`text-xs px-3 py-1 font-semibold ${
+              isSoham 
+                ? 'border-soham text-soham bg-soham/10' 
+                : 'border-dorothy text-dorothy bg-dorothy/10'
+            }`}
+          >
             {highlight}
           </Badge>
         </div>

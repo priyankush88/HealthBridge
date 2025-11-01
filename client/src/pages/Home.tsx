@@ -42,14 +42,14 @@ export default function Home() {
             />
             <DoctorCard
               name="Dr. Dorothy Dessa"
-              title="Reproductive Medicine Specialist"
+              title="Reproductive medicine and surgery specialist"
               imageUrl={dorothyImage}
               specializations={[
                 "In Vitro Fertilization (IVF)",
                 "Intra Uterine Insemination (IUI)",
                 "3D & 4D Ultrasonography",
               ]}
-              highlight="Specialized Reproductive Medicine Expert"
+              highlight="Reproductive medicine and surgery specialist"
               profileLink="/dr-dorothy"
             />
           </div>

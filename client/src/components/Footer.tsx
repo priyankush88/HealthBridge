@@ -59,13 +59,9 @@ export default function Footer() {
               <div>
                 <h5 className="text-sm font-medium text-foreground mb-2">Dr. Soham Ghosh</h5>
                 <div className="space-y-2">
-                  <a href="tel:+919051067971" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-phone-soham">
-                    <Phone className="h-4 w-4" />
-                    +91 90510 67971
-                  </a>
-                  <a href="https://wa.me/919051067971" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp-soham">
+                  <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp-soham">
                     <SiWhatsapp className="h-4 w-4" />
-                    WhatsApp
+                    WhatsApp: +91 81004 35512
                   </a>
                   <a href="mailto:hands.sohamghosh@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-email-soham">
                     <Mail className="h-4 w-4" />
@@ -76,13 +72,9 @@ export default function Footer() {
               <div>
                 <h5 className="text-sm font-medium text-foreground mb-2">Dr. Dorothy Dessa</h5>
                 <div className="space-y-2">
-                  <a href="tel:+919051067954" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-phone-dorothy">
-                    <Phone className="h-4 w-4" />
-                    +91 90510 67954
-                  </a>
-                  <a href="https://wa.me/919051067954" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp-dorothy">
+                  <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp-dorothy">
                     <SiWhatsapp className="h-4 w-4" />
-                    WhatsApp
+                    WhatsApp: +91 81004 35512
                   </a>
                   <a href="mailto:drdorothydessa@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-email-dorothy">
                     <Mail className="h-4 w-4" />

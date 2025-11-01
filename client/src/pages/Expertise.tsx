@@ -117,7 +117,7 @@ export default function Expertise() {
               Gynecology & Reproductive Medicine
             </h2>
             <p className="text-lg text-muted-foreground">
-              Expert fertility care by Dr. Dorothy Dessa, Specialized Reproductive Medicine Expert
+              Expert fertility care by Dr. Dorothy Dessa, Reproductive medicine and surgery specialist
             </p>
           </div>
 
