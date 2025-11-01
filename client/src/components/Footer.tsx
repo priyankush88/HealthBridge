@@ -56,26 +56,20 @@ export default function Footer() {
           <div>
             <h4 className="text-base font-semibold text-foreground mb-4">Contact Us</h4>
             <div className="space-y-4">
-              <div>
-                <h5 className="text-sm font-medium text-foreground mb-2">Dr. Soham Ghosh</h5>
-                <div className="space-y-2">
-                  <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp-soham">
-                    <SiWhatsapp className="h-4 w-4" />
-                    WhatsApp: +91 81004 35512
-                  </a>
+              <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp">
+                <SiWhatsapp className="h-4 w-4" />
+                WhatsApp: +91 81004 35512
+              </a>
+              <div className="pt-2 space-y-3">
+                <div>
+                  <h5 className="text-sm font-medium text-foreground mb-2">Dr. Soham Ghosh</h5>
                   <a href="mailto:hands.sohamghosh@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-email-soham">
                     <Mail className="h-4 w-4" />
                     hands.sohamghosh@gmail.com
                   </a>
                 </div>
-              </div>
-              <div>
-                <h5 className="text-sm font-medium text-foreground mb-2">Dr. Dorothy Dessa</h5>
-                <div className="space-y-2">
-                  <a href="https://wa.me/918100435512" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-whatsapp-dorothy">
-                    <SiWhatsapp className="h-4 w-4" />
-                    WhatsApp: +91 81004 35512
-                  </a>
+                <div>
+                  <h5 className="text-sm font-medium text-foreground mb-2">Dr. Dorothy Dessa</h5>
                   <a href="mailto:drdorothydessa@gmail.com" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors hover-elevate px-2 py-1 -ml-2 rounded-md" data-testid="link-email-dorothy">
                     <Mail className="h-4 w-4" />
                     drdorothydessa@gmail.com
